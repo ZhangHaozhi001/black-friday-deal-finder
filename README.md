@@ -51,9 +51,15 @@ writes `dossier.json` there with the vendored make.fun library:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`screenshots/` holds four real renders of the site taken by its maker: the board on desktop, the board
-with the Audio + 50%-off filters visibly applied, one deal's evidence page, and the board at a phone's
-size. `shots.json` records which view each screenshot shows.
+`screenshots/` holds four real renders of the site taken by its maker (see `shots.json` for the view each
+one shows):
+
+1. `1-home.jpg` — the board on desktop, sorted by biggest % off: Fire TV Stick 4K at −67% leads.
+2. `2-audio-50.jpg` — the board with the **Audio** category and **50% off or more** filters applied,
+   narrowing 43 deals to 3, so the filters are seen working, not just present.
+3. `3-deal-sony-xm5.jpg` — the Sony WH-1000XM5 deal page: its verdict, the evidence for it, the check
+   time and the source the price was read from.
+4. `4-phone.jpg` — the board at a phone's size (390 × 844), filters and cards in a single column.
 
 ## License
 
